@@ -6,7 +6,7 @@ TEXT = "I wasn’t asleep; I was inspecting the ceiling. It passed. The meeting 
 
 
 def output_dir():
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main():
